@@ -1,0 +1,41 @@
+D:\WindowsApplication2\WindowsApplication2\bin\Debug\WindowsApplication2.exe.config
+D:\WindowsApplication2\WindowsApplication2\bin\Debug\WindowsApplication2.exe
+D:\WindowsApplication2\WindowsApplication2\bin\Debug\WindowsApplication2.pdb
+D:\WindowsApplication2\WindowsApplication2\bin\Debug\WindowsApplication2.xml
+D:\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.vbprojResolveAssemblyReference.cache
+D:\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.Form1.resources
+D:\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.Resources.resources
+D:\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.vbproj.GenerateResource.Cache
+D:\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.exe
+D:\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.xml
+D:\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.pdb
+D:\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.Form2.resources
+D:\WindowsApplication2\WindowsApplication2\obj\Debug\WindowsApplication2.Form3.resources
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\bin\Debug\WindowsApplication2.exe.config
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.exe
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.xml
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.pdb
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\bin\Debug\WindowsApplication2.exe
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\bin\Debug\WindowsApplication2.pdb
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\bin\Debug\WindowsApplication2.xml
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.vbprojResolveAssemblyReference.cache
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.Form1.resources
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.Form2.resources
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.Form3.resources
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.Resources.resources
+D:\VB.NQT\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.vbproj.GenerateResource.Cache
+D:\VB\đồ án vb3\WindowsApplication2\bin\Debug\WindowsApplication2.exe.config
+D:\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.exe
+D:\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.xml
+D:\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.pdb
+D:\VB\đồ án vb3\WindowsApplication2\bin\Debug\WindowsApplication2.exe
+D:\VB\đồ án vb3\WindowsApplication2\bin\Debug\WindowsApplication2.pdb
+D:\VB\đồ án vb3\WindowsApplication2\bin\Debug\WindowsApplication2.xml
+D:\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.Form1.resources
+D:\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.Form2.resources
+D:\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.Resources.resources
+D:\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.vbproj.GenerateResource.Cache
+D:\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.Formdk.resources
+D:\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.vbproj.AssemblyReference.cache
+D:\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.exe.config
+D:\VB\đồ án vb3\WindowsApplication2\obj\Debug\WindowsApplication2.vbproj.CoreCompileInputs.cache
