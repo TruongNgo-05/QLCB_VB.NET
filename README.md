@@ -1,6 +1,3 @@
-# Flight Management – VB.NET WinForms
-
-Bản viết lại luồng sử dụng từ đồ án VB3 (Quản lý chuyến bay), giữ VB.NET .NET Framework 4.8, SQL Server, tên solution WindowsApplication2.sln. Không dùng thư viện ngoài. Giao diện được xây dựng bằng code trong Program.vb, không dùng Designer cũ.
 
 ## Cài đặt
 1. Cài Visual Studio 2022 với workload .NET desktop development và targeting pack .NET Framework 4.8; SQL Server Express 2016 SP1 trở lên + SSMS.
